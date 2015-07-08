@@ -14,8 +14,9 @@ There is only one level since it is an endless runner. The timer speeds up as ti
 ## Technical
 ### Scenes
 * Main Menu
-* World Select
+* World Select(?)
 * Gameplay
+* Game Over
 
 ### Controls/Input
 * Tap based controls
