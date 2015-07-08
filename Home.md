@@ -45,6 +45,7 @@ There is only one level since it is an endless runner. The timer speeds up as ti
     * Jump
     * Resolve player death
 * Control scheme for player
+
 ^if not done push into week 4
 
 ### Week 4 (7/13 - 7/19/2015) - _finishing a playable build_
