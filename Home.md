@@ -39,7 +39,7 @@ There is only one level since it is an endless runner. The timer speeds up as ti
 
 
 ## MVP Milestones
-### Week 1 (7/8 - 7/12/2015)
+### Week 3 (7/10 - 7/12/2015)
 * Implement platformer physics
   * Add gravity to all entities/objects except the ledges
   * Entity movement
@@ -47,23 +47,23 @@ There is only one level since it is an endless runner. The timer speeds up as ti
     * Resolve player/enemy death
 * Control scheme for player
 
-### Week 2 (7/13 - 7/19/2015) - _finishing a playable build_
+### Week 4 (7/13 - 7/19/2015) - _finishing a playable build_
 * Implement coins and dollar bills
 * Implement a change between worlds
 
-### Week 3 (7/20 - 7/26/2015)
+### Week 5 (7/20 - 7/26/2015)
 * World design -- look at how the transition between worlds is like and fix if possible (Playtest)
 * Save user data -- how much money was collected in each run and show high score (Game Over Scene)
 
-### Week 4 (7/27 - 8/2/2015) - _finishing core gameplay_
+### Week 6 (7/27 - 8/2/2015) - _finishing core gameplay_
 * control of player in each run between worlds -- playtest
 * Refine control scheme of character -- the jumps and such
 
-### Week 5 (8/3 - 8/9/2015)
+### Week 7 (8/3 - 8/9/2015)
 * World select scene
 * Determine what other polish is needed
 
-### Week 6 (8/10 - 8/14/2014) - _finishing the polish_
+### Week 8 (8/10 - 8/14/2014) - _finishing the polish_
 * Work on effects for coin and dollar bill collecting -- as well as other affects that the game might need
 * Integrate analytics
 * Screenshots
