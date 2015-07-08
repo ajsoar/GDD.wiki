@@ -64,7 +64,7 @@ There is only one level since it is an endless runner. The timer speeds up as ti
 * World select scene
 * Determine what other polish is needed
 
-### Week 8 (8/10 - 8/14/2014) - _finishing the polish_
+### Week 8 (8/10 - 8/14/2015) - _finishing the polish_
 * Work on effects for coin and dollar bill collecting -- as well as other affects that the game might need
 * Integrate analytics
 * Screenshots
