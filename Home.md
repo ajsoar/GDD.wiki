@@ -48,20 +48,20 @@ There is only one level since it is an endless runner. The timer speeds up as ti
 
 ^if not done push into week 4
 
-### Week 4 (7/13 - 7/19/2015) - _finishing a playable build_
+### Week 4 (7/13 - 7/19/2015)
 * Implement coins and the timer
 
 ### Week 5 (7/20 - 7/26/2015)
 * Save user data -- how much money was collected in each run and show high score (Game Over Scene)
 * make a Main Menu or a drop down like in Sushi Neko
 
-### Week 6 (7/27 - 8/2/2015) - _finishing core gameplay_
+### Week 6 (7/27 - 8/2/2015)
 * Start polishing everything and putting other fancy effects
 
 ### Week 7 (8/3 - 8/9/2015)
 * Determine what other polish is needed
 
-### Week 8 (8/10 - 8/14/2015) - _finishing the polish_
+### Week 8 (8/10 - 8/14/2015)
 * Screenshots
 * Write game description for App store
 * Play around with Apportable to see if Android release is feasible
