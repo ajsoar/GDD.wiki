@@ -50,9 +50,9 @@ There is only one level since it is an endless runner. The timer speeds up as ti
 
 ### Week 4 (7/13 - 7/19/2015)
 * Implement coins and the timer
+* Save user data -- how much money was collected in each run and show high score (Game Over Scene)
 
 ### Week 5 (7/20 - 7/26/2015)
-* Save user data -- how much money was collected in each run and show high score (Game Over Scene)
 * make a Main Menu or a drop down like in Sushi Neko
 
 ### Week 6 (7/27 - 8/2/2015)
