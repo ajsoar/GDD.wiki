@@ -1,6 +1,6 @@
 ## Game Design
 ### Objective
-Try to stay out of poverty while collecting money as fast as you can; money helps gain life back.
+Try to not fall by jumping onto ledges; money helps gain life back.
 ### Gameplay Mechanics
 This is an endless runner game that uses normal platformer physics. A player's character runs on it's own but controls the jumps that their character makes. Money is collected by colliding with a coin. The world will contain random in air platforms, coins, a timer, and of course the player's character. The player can change the direction of the jump also controlling where his/her character is running towards.
 
