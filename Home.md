@@ -1,11 +1,11 @@
 ## Game Design
 ### Objective
-Try to not fall by jumping onto ledges; money helps gain life back.
+Try to not fall by jumping onto ledges.
 ### Gameplay Mechanics
-This is an endless runner game that uses normal platformer physics. A player's character runs on it's own but controls the jumps that their character makes. Money is collected by colliding with a coin. The world will contain random in air platforms, coins, a timer, and of course the player's character. The player can change the direction of the jump also controlling where his/her character is running towards.
+This is an endless runner game that uses normal platformer physics. A player jumps onto platforms by the use of TWO jumps. A player can not get onto a platform with just one jump. The world will contain randomly placed in air platforms. 
 
 ### Level Design
-There is only one level since it is an endless runner. The timer speeds up as time progresses.
+There is only one level since it is an endless runner where one tries not to fall into a pit of despair.
 
 ## Technical
 ### Scenes
@@ -18,10 +18,9 @@ There is only one level since it is an endless runner. The timer speeds up as ti
 ### Controls/Input
 * Tap based controls
   * 1st Tap:
-    * starts running
-  * 2nd, 3rd, 4th, etc. taps:
-    * controls the jump of the character (toggles between the left and right direction) 
-  * Tap two consecutive times to jump higher right/left
+    * starts actual game
+  * 2nd+ Tap:
+    * jumping (only 2 consecutive ones will be allowed for each block; others after will not react)
 
 ### Classes/CCBs
 * Scenes
@@ -34,7 +33,6 @@ There is only one level since it is an endless runner. The timer speeds up as ti
   * Entity (abstract superclass)
     * Player
   * WorldObject (abstract superclass)
-    * Coins
     * ledges to jump onto
 
 ## MVP Milestones
@@ -49,8 +47,7 @@ There is only one level since it is an endless runner. The timer speeds up as ti
 ^if not done push into week 4
 
 ### Week 4 (7/13 - 7/19/2015)
-* Implement coins and the timer
-* Save user data -- how much money was collected in each run and show high score (Game Over Scene)
+* Save user data -- how many jumps as well as blocks they have passed/ stepped onto (Game Over Scene)
 
 ### Week 5 (7/20 - 7/26/2015)
 * make a Main Menu or a drop down like in Sushi Neko
