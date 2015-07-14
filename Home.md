@@ -24,10 +24,10 @@ There is only one level since it is an endless runner where one tries not to fal
 
 ### Classes/CCBs
 * Scenes
-  * Main Menu
+  * MainScene
+  * MainMenu
   * World Select(optional)
   * Tutorial (optional)
-  * Gameplay
   * GameOver
 * Nodes/Sprites
   * Entity (abstract superclass)
@@ -47,12 +47,11 @@ There is only one level since it is an endless runner where one tries not to fal
 ^if not done push into week 4
 
 ### Week 4 (7/13 - 7/19/2015)
-* Save user data -- how many jumps as well as blocks they have passed/ stepped onto (Game Over Scene)
+* Save user data -- how many jumps as well as blocks they have passed/ stepped onto (Game Over Screen)
 * ledge movement
 
 ### Week 5 (7/20 - 7/26/2015)
 * make a Main Menu or a drop down like in Sushi Neko
-* make actual game over scene 
 
 ### Week 6 (7/27 - 8/2/2015)
 * Start polishing everything and putting other fancy effects
