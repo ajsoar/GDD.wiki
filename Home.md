@@ -48,9 +48,11 @@ There is only one level since it is an endless runner where one tries not to fal
 
 ### Week 4 (7/13 - 7/19/2015)
 * Save user data -- how many jumps as well as blocks they have passed/ stepped onto (Game Over Scene)
+* ledge movement
 
 ### Week 5 (7/20 - 7/26/2015)
 * make a Main Menu or a drop down like in Sushi Neko
+* make actual game over scene 
 
 ### Week 6 (7/27 - 8/2/2015)
 * Start polishing everything and putting other fancy effects
