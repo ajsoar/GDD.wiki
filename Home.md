@@ -41,14 +41,12 @@ There is only one level since it is an endless runner where one tries not to fal
 
 ## MVP Milestones
 ### Week 3 (7/10 - 7/12/2015)
-* Implement platformer physics
+* Implement platformer physics -- DONE!
   * Add gravity to all entities/objects except the ledges
   * Entity movement
     * Jump
     * Resolve player death
-* Control scheme for player
-
-^if not done push into week 4
+* Control scheme for player -- DONE!
 
 ### Week 4 (7/13 - 7/19/2015)
 * Save user data -- how many jumps as well as blocks they have passed/ stepped onto (Game Over Screen)
