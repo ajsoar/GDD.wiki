@@ -1,8 +1,8 @@
 ## Game Design
 ### Objective
-Platformer game in landscape!
-shouldnt always be able to jump in mid air
-look at hoppy bunny, and use clampf(....) to clamp velocity when jumping and falling
+* Platformer game in landscape!
+* shouldnt always be able to jump in mid air
+* look at hoppy bunny, and use clampf(....) to clamp velocity when jumping and falling
 
 **A more explicit one sentence objective.**
 Try to not fall by jumping onto ledges.
