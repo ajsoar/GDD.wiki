@@ -1,7 +1,10 @@
 ## Game Design
 ### Objective
+**A more explicit one sentence objective.**
 Try to not fall by jumping onto ledges.
+
 ### Gameplay Mechanics
+**Full detail gameplay mechanics, such that another developer could build your game given your GDD**
 This is an endless runner game that uses normal platformer physics. A player jumps onto platforms by the use of TWO jumps. A player can not get onto a platform with just one jump. The world will contain randomly placed in air platforms. 
 
 ### Level Design
@@ -16,6 +19,7 @@ There is only one level since it is an endless runner where one tries not to fal
 * Game Over
 
 ### Controls/Input
+**Major selling point for your game, be very specific about what happens (exactly) when a user touches a specific portion of the screen**
 * Tap based controls
   * 1st Tap:
     * starts actual game
