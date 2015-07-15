@@ -7,16 +7,15 @@ To do before playtesting
 * look at hoppy bunny, and use clampf(....) to clamp velocity when jumping and falling
 
 **A more explicit one sentence objective.**
-
-Try to not fall by jumping onto ledges.
+An endless scroller game where a character jumps onto moving platforms to escape from falling. 
 
 ### Gameplay Mechanics
 **Full detail gameplay mechanics, such that another developer could build your game given your GDD**
 
-This is an endless runner game that uses normal platformer physics. A player jumps onto platforms by the use of TWO jumps. A player can not get onto a platform with just one jump. The world will contain randomly placed in air platforms. 
+This is an endless scroller game that uses normal platformer physics. A player jumps onto platforms by going from platform to platform by only using two jumps . A player can not get onto a platform with just one jump. The world will contain randomly placed in air platforms that also move in mid air 
 
 ### Level Design
-There is only one level since it is an endless runner where one tries not to fall into a pit of despair.
+There is only one level since it is an endless scroller where one tries not to fall off a platform.
 
 ## Technical
 ### Scenes
@@ -29,11 +28,18 @@ There is only one level since it is an endless runner where one tries not to fal
 ### Controls/Input
 **Major selling point for your game, be very specific about what happens (exactly) when a user touches a specific portion of the screen**
 
-* Tap based controls
-  * 1st Tap:
+* Tap based controls: A player can tap anywhere onto the screen for these things to happen
+  * 1st tap when one opens up the game and the game scene is opened up:
     * starts actual game
-  * 2nd+ Tap:
-    * jumping (only 2 consecutive ones will be allowed for each block; others after will not react)
+  * 1st tap going onto a platform:
+    * The player jumps into mid-air but has not been able to reach the next platform yet
+  * 2nd tap when in mid air and trying to land onto the platform:
+    * The player lands on platform and stays on it till the next jump
+    * The player misses the platform and dies once he/she reaches the bottom of the screen
+    * If the player tries to tap more than two consecutive times no jumping will happen
+  * tapping from the platform: everything from the count of taps is reset
+    * The first tap is like that of when you start the game; the player jumps into mid-air but does not reach the next platform
+    * The second tap either lets the player land onto the next platform or the player falls instead and die once he/she reaches the bottom    
 
 ### Classes/CCBs
 * Scenes
