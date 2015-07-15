@@ -1,5 +1,8 @@
 ## Game Design
 ### Objective
+Platformer game in landscape!
+shouldnt always be able to jump in mid air
+
 **A more explicit one sentence objective.**
 Try to not fall by jumping onto ledges.
 
