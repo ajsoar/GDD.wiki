@@ -12,7 +12,7 @@ An endless scroller game where a character jumps onto moving platforms to escape
 ### Gameplay Mechanics
 **Full detail gameplay mechanics, such that another developer could build your game given your GDD**
 
-This is an endless scroller game that uses normal platformer physics. A player jumps onto platforms by going from platform to platform by only using two jumps . A player can not get onto a platform with just one jump. The world will contain randomly placed in air platforms that also move in mid air 
+This is an endless scroller game that uses normal platformer physics. A player jumps onto platforms by going from platform to platform by only using two jumps . A player can not get onto a platform with just one jump. The world will contain randomly placed in air platforms that also move in mid-air. 
 
 ### Level Design
 There is only one level since it is an endless scroller where one tries not to fall off a platform.
