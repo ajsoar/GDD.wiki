@@ -68,10 +68,15 @@ There is only one level since it is an endless scroller where one tries not to f
 * ledge movement
 
 ### Week 5 (7/20 - 7/26/2015)
-* make a Main Menu or a drop down like in Sushi Neko
+* make a Main Menu/ Home Screen
+  * Something similar to peeved penguins
+  * Similar to other games -- research for landscape games home screen 
 
 ### Week 6 (7/27 - 8/2/2015)
 * Start polishing everything and putting other fancy effects
+  * start with the actual assets:
+    * basic shapes so it is not that hard
+    * idea right now = neon colors?
 
 ### Week 7 (8/3 - 8/9/2015)
 * Determine what other polish is needed
