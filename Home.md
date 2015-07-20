@@ -7,7 +7,7 @@ To do before playtesting
 * look at hoppy bunny, and use clampf(....) to clamp velocity when jumping and falling
 
 **A more explicit one sentence objective.**
-An endless scroller game where a character jumps onto moving platforms to escape from falling. 
+An endless scroller game where a character jumps onto random moving platforms to escape from falling. 
 
 ### Gameplay Mechanics
 **Full detail gameplay mechanics, such that another developer could build your game given your GDD**
@@ -69,6 +69,7 @@ There is only one level since it is an endless scroller where one tries not to f
 
 ### Week 5 (7/20 - 7/26/2015)
 * finish the jump with enum
+* moving platforms?
 * fix the several glitches that are seen in the gameplay
 * make a Main Menu/ Home Screen
   * Something similar to peeved penguins
