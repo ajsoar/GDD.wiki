@@ -69,7 +69,7 @@ There is only one level since it is an endless scroller where one tries not to f
 
 ### Week 5 (7/20 - 7/26/2015)
 * finish the jump with enum
-* fix the several glitches that are scene in the gameplay
+* fix the several glitches that are seen in the gameplay
 * make a Main Menu/ Home Screen
   * Something similar to peeved penguins
   * Similar to other games -- research for landscape games home screen 
