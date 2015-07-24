@@ -80,7 +80,7 @@ There is only one level since it is an endless scroller where one tries not to f
 
 ### Week 6 (7/27 - 8/2/2015)
 * TOP PRIORITY: ADD IN BLOODY ASSETS :hocho: :skull:
-* Everything below this is not important at all.
+* Everything below this is not important at all. (except settings takes second priority)
 * Make a settings screen 
 * share scores to fb and twitter
 * More characters? and bg
