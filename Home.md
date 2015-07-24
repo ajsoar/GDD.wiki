@@ -79,7 +79,7 @@ There is only one level since it is an endless scroller where one tries not to f
 * Make the main assets
 
 ### Week 6 (7/27 - 8/2/2015)
-* TOP PRIORITY: ADD IN BLOODY ASSETS :honcho:
+* TOP PRIORITY: ADD IN BLOODY ASSETS :hocho:
 * find sounds for the game
 * Make a settings screen
 * share scores to fb and twitter
