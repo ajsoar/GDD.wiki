@@ -46,7 +46,8 @@ There is only one level since it is an endless scroller where one tries not to f
   * MainScene
   * MainMenu
   * World Select(optional)
-  * Tutorial (optional)
+  * Settings
+  * Store
   * GameOver
 * Nodes/Sprites
   * Entity (abstract superclass)
@@ -74,12 +75,15 @@ There is only one level since it is an endless scroller where one tries not to f
 * make a Main Menu/ Home Screen
   * Something similar to peeved penguins
   * Similar to other games -- research for landscape games home screen 
+* Fix Game Over Screen
+* Make the main assets
 
 ### Week 6 (7/27 - 8/2/2015)
-* Start polishing everything and putting other fancy effects
-  * start with the actual assets:
-    * basic shapes so it is not that hard
-    * idea right now = neon colors?
+* find sounds for the game
+* Make a settings screen
+* share scores to fb and twitter
+* More characters? and bg
+* in-app purchases?
 
 ### Week 7 (8/3 - 8/9/2015)
 * Determine what other polish is needed
